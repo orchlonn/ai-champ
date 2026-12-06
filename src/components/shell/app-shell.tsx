@@ -48,7 +48,7 @@ export function AppShell({ children }: { children: ReactNode }) {
                 </Suspense>
               ) : null}
               <Suspense fallback={null}>
-                <ActiveMarker href={item.href} className="absolute inset-y-2 left-0 w-1 rounded-r bg-sky-400" />
+                <ActiveMarker href={item.href} className="absolute inset-y-2 left-0 w-1 rounded-r bg-lime-300" />
               </Suspense>
             </Link>
           ))}
